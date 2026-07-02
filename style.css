@@ -1,0 +1,536 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.head{
+    display: flex;
+    /* align-items: center; */
+    height: 140px;
+    width: 100%;
+    background-color: black;
+    
+}
+.logo{
+    align-items: flex-start;
+    height: 80px;
+    width: 12%;
+    background-image: url(https://images-beta.tossdown.com/site/65b73fb7-2706-4440-87b9-9555fcd0ba80.webp);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-left:40px;
+    margin-top: 50px;
+    font-size: x-large;
+
+    
+}
+
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center             ;
+    gap: 5%;
+    align-items: center; 
+    margin-left: 250px;  
+    margin-top: 50px;
+    gap: 25px;
+    font-size: large;
+    font-style: normal;
+    font-weight: 700;
+   
+    
+
+}
+ul li{
+    list-style: none;   
+    margin-right: 10px;
+    text-style-position:inside;
+}
+ul li a{
+    text-decoration: none;
+    color: antiquewhite;
+    padding-bottom: 20px;
+    margin-bottom: 50px;
+     text-transform: capitalize;
+
+}
+.cart {
+    display: flex;justify-content: center;
+    margin: 50px;
+    margin-left: 20px;
+    gap: 30px;
+}
+.cart a {
+    margin-left: 30px;
+    margin-top: 40px;
+
+}
+
+button{
+    display: flex;justify-content: center;
+    align-items: center;
+    
+    height: 60px;
+    width: 180px;
+    border-radius: 30px;
+    background-color: rgb(252, 18, 18);
+    color: antiquewhite;
+    text-transform: capitalize;
+    /* margin-top: 75px; */
+    border: 2px solid black;
+    /* margin-right: 80px; */
+}
+
+.slider{
+    width: 100%;
+    height: 600px;
+    background-color: red;
+    margin-top: 140px;
+    overflow: hidden;
+}
+.slides{
+    display: flex;
+    width: 300%;
+    height: 600px;
+    overflow: hidden;
+    /* animation: slide 18s infinite; */
+    flex-shrink: 0;
+}
+
+@keyframes slide{
+    0%,25%{
+        transform: translateX(0);
+    }
+
+    33%,58%{
+        transform: translateX(-100%);
+    }
+
+    66%,91%{
+        transform: translateX(-200%);
+    }
+
+    100%{
+        transform: translateX(0);
+    }
+}
+.menu{
+    height: 600px;
+    width: 100%;
+    background-color: black;
+    
+
+}
+.menu h1{
+    text-align: center;
+    text-transform: capitalize;
+    color: antiquewhite;
+    text-align: center;
+    padding-top: 60px;
+    font-weight: 800;
+    font-family: sans-serif;
+    
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-top: 50px;
+
+}
+.box{
+    height: 350px;
+    width: 15%;
+    gap: 15px;
+    background-color:black;
+    /* justify-content: center;
+    align-items: center;
+    align-self: center; */
+}
+.card h3{
+    color: antiquewhite;
+    text-transform: capitalize;
+    font-family:sans-serif ;
+    text-align:center;
+    padding-top: 20px;
+}
+.img1{
+    height: 320px;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/174d23fc-3897-43ed-a20b-15c78613d2ec.webp);
+    background-size: cover;
+    background-position: center;
+}
+.img2{
+    height: 320px;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/5040fa98-dfb9-46ea-88ea-295ca3c566cc.webp);
+    background-size: cover;
+    background-position: center;
+}
+.img3{
+    height: 320px;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/f0c37e1e-408c-4a4d-b47f-71727066d8f0.webp);
+    background-size: cover;
+    background-position: center;
+}
+.img4{
+    height: 320px;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/0e588fff-bf91-4c17-ad67-342add033c06.webp);
+    background-size: cover;
+    background-position: center;
+}
+.img5{
+    height: 320px;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/ae2be7e7-974b-4ca2-865e-440c2237783e.webp);
+    background-size: cover;
+    background-position: center;
+}
+.salt{
+    display: flex;
+    height: 400px;
+    width: 100%;
+    background-color: black;
+
+}
+.img6{
+    height: 400px;
+    width: 50%;
+    background-image: url(https://static.tossdown.com/images/308fb0ff-0dfd-486f-966c-d86b7b6199a8.webp);
+    background-size: cover;
+    background-position: center;
+}
+.one{
+    height: 400px;
+    width: 50%;
+    align-self: flex-end;
+
+}
+.one h3{
+    color: red;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    justify-content: flex-start;
+    padding-left: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 30px;
+}
+.one h1{
+    color: antiquewhite;
+    text-transform: capitalize;
+     padding-left: 100px;
+     font-weight: 900;
+     font-size: 60px;
+     padding-top: 10px;
+}
+.one p{
+    color: antiquewhite;
+    padding-left: 100px;
+    font-weight: 500;
+    padding-top: 40px;
+    text-align: justify;
+}
+.one button{
+    background-color: black;
+    color:antiquewhite;
+    border: 2px solid white;
+    text-transform: capitalize;
+    font-weight: 300;
+    height: 50px;
+    width: 140px;
+    margin-left: 100px;
+}
+.one button i{
+    background-color: antiquewhite;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 3px;
+}
+.deals{
+    height: 1250px;
+    width: 100%;
+    background-color: black;
+}
+.deals h1{
+    text-transform: capitalize;
+    color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+    font-size: 40px;
+}
+.del{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+     
+}
+.deel{
+    height: 500px;
+    width: 350px;
+    background-color: black;
+
+}
+#img1{
+    height: 70%;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/7963085a-4c91-4fe6-b899-70266e464656.webp);
+    background-position: center;
+    background-size: cover;
+}
+#img2{
+    height: 70%;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/72564eae-6254-4ec3-847d-976828221019.webp);
+    background-position: center;
+    background-size: cover;
+}
+#img3{
+    height: 70%;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/0ef7127c-188b-4448-9781-1027ab3a320d.webp);
+    background-position: center;
+    background-size: cover;
+}
+#img4{
+    height: 70%;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/d36519b4-3657-4df2-9aa0-0c8e21ad8445.webp);
+    background-position: center;
+    background-size: cover;
+}
+#img5{
+    height: 70%;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/a8360459-10c2-403a-873c-3e0e136a805b.webp);
+    background-position: center;
+    background-size: cover;
+}
+#img6{
+    height: 70%;
+    width: 100%;
+    background-image: url(https://static.tossdown.com/images/ceca678d-0ba9-40bc-a0f4-471431f6b007.webp);
+    background-position: center;
+    background-size: cover;
+}
+.deel h3{
+    color: antiquewhite;
+    text-transform: capitalize;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+    text-align: center;
+    padding-top: 10px;
+}
+.deel p{
+    text-transform: capitalize;
+    font-size: x-large;
+    font-weight: 600;
+    color: antiquewhite;
+    text-align: center;
+    padding-top:20px ;
+}
+.deel #logo{
+    align-items: center;
+    padding-left: 50%;
+    padding-top: 15px;
+    height: 40px;
+    width: 40px;
+    font-size: 35px;
+}
+.week{
+    height: 600px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    
+
+}
+.txt{
+    width: 50%;
+    height: 500px;
+    padding-left: 0px;
+    /* border: 2px solid white; */
+}
+.txt h2{
+    color: red;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: left;
+    padding: 35px;
+
+}
+.txt h1{
+    color: antiquewhite;
+    text-transform: capitalize;
+    font-size: 45px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding-left: 40px;
+}
+.txt p{
+    color: antiquewhite;
+    text-transform: capitalize;
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+    padding: 10px;
+    padding-left: 40px;
+    
+
+}
+.txt h3{
+    color: antiquewhite;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    padding-top: 15px;
+    padding-left: 40px;
+
+}
+.txt button{
+    height: 60px;
+    width: 160px;
+    border-radius: 35px;
+    margin-left: 35px;
+    margin-top: 20px;
+}
+.txt button i{
+    font-size: 20px;
+    align-self: center;
+}
+
+.speg{
+    height: 500px;
+    width: 50%;
+
+}
+.end
+{
+    display: flex;
+    /* justify-content: center; */
+    background-color: black;
+    /* height: 1000px; */
+    /* width: 1000px; */
+    color: antiquewhite;
+}
+.foot-left{
+    height: 600px;
+    width: 30%;
+    align-items: flex-start;
+    margin-left: 45px;
+}
+.foot-logo{
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+.foot-left p{
+    letter-spacing: 1px;
+    font-family:'Times New Roman', Times, serif ;
+    font-weight: lighter;
+    font-size: medium;
+    text-align: left;
+    letter-spacing: 1.5px;
+}
+.foot-left h6{
+    padding-top: 40px;
+    font-size: large;
+}
+.site{
+    /* display: block; */
+    height: 600px;
+    width: 20%;
+    padding-top: 20px;
+    padding-left: 25px;
+    font-size: medium;
+    font-weight: 300;
+    white-space: nowrap;
+}
+
+
+.links h1{
+    font-size: 18px;
+    
+}
+.links ul{
+    display: block;
+    text-align: left;
+    align-items: start;
+    margin: 0;
+    padding: 0;
+    margin-top: 10px;
+    
+}
+.links ul li{
+  line-height: 35px;
+  font-size: 15px;
+  text-transform: capitalize;  
+}
+.contact{
+    height: 600px;
+    width: 20%;
+    /* white-space: nowrap; */
+    text-transform: capitalize;
+    line-height: 42px;
+    padding-top: 10px;
+    font-size: 12px;
+}
+.contact h1{
+    font-size: 18px;
+}
+.contact p{
+    font-size: 15px;
+}
+
+.follow-btn{
+    display: flex;
+    height: 500px;width: 20%;
+    padding-top: 15px;
+    padding-left: 30px;
+}
+
+.follow-btn a{
+    font-size: 30px;
+    background-color: rgb(12, 12, 12);
+    letter-spacing: 2px;
+    margin-top: 40px;
+     /* height: 200px;width: 200px; */
+     border-radius: 50%; 
+
+    gap: 10px;
+
+}
+.follow-btn .tags{
+    padding-top: 20px;
+}
+
+.follow-btn h1{
+     font-size: 18px;
+}
+.lst img{
+    margin-top: 20px;
+    gap: 8px;
+}
